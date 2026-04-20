@@ -1,0 +1,1 @@
+export { router as clientRoute } from "./clientRoute";
